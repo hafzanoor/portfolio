@@ -4,8 +4,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hafza Noor | Computer Vision &amp; Trustworthy AI</title>
-  <meta name="description" content="Hafza Noor – researcher in computer vision, trustworthy AI and optimization at Bahauddin Zakariya University, with work on explainable brain tumor MRI classification and 3D segmentation.">
+  <title>Hafza Noor | Environmental Data Science &amp; Machine Learning</title>
+  <meta name="description" content="Hafza Noor – mathematics graduate (BZU, Pakistan) working on environmental data science: air-pollution forecasting, CO2 emissions decomposition and trustworthy machine learning.">
 
   <!-- Favicon -->
   <link rel="icon" href="images/favicon.png" type="image/png">
@@ -21,8 +21,8 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
   <!-- Custom CSS -->
-  <link rel="stylesheet" href="./css/style.css?v=20261108">
-  <link rel="stylesheet" href="./css/responsive.css?v=20261108">
+  <link rel="stylesheet" href="./css/style.css?v=20261202">
+  <link rel="stylesheet" href="./css/responsive.css?v=20261202">
 
   <!-- Styles for the 2026 sections (kept inline so the page works even if style.css is cached) -->
   <style id="portfolio-2026">
@@ -340,7 +340,7 @@
     <div class="container text-center text-white">
       <p class="welcome-text">Welcome</p>
       <h1>I'm <span id="typed">Hafza Noor</span></h1>
-      <p class="hero-tagline">Computer Vision &middot; Trustworthy AI &middot; Optimization</p>
+      <p class="hero-tagline">Environmental Data Science &middot; Machine Learning &middot; Optimization</p>
       <a href="#research" class="btn-custom mt-6">See My Research</a>
     </div>
 
@@ -360,27 +360,30 @@
         <div class="col-lg-7">
           <h3>Hello, I'm <span class="text-primary">Hafza Noor</span></h3>
           <p>
-            I am a mathematics researcher at Bahauddin Zakariya University, Multan, working on trustworthy deep learning
-            for brain tumor MRI: from 2D tumor classification to 3D multimodal tumor segmentation, supervised by
-            Dr.&nbsp;Fiza Zafar.
+            I studied mathematics at Bahauddin Zakariya University, Multan (BS 2021&ndash;2025), and I now work on
+            <strong>environmental data science</strong>: using data, statistics and machine learning to understand air
+            pollution and carbon emissions. My recent projects forecast winter smog in Lahore from weather data and
+            decompose the drivers of CO<sub>2</sub> emissions in Pakistan and China from 1990 to 2024.
           </p>
           <p>
-            I care about models that can be trusted, not just models that score well. In my MRI work I audited the
-            benchmark for train&ndash;test leakage, measured calibration, and added Grad-CAM explanations and human-review
-            escalation. My mathematics background (optimization, statistics and numerical analysis) shapes how I design
-            and evaluate models.
+            What I care about most is whether a result can be trusted: a fair baseline, a test set the model has never
+            seen, and an honest list of limitations. I learned this in my machine-learning work on brain MRI with
+            Dr.&nbsp;Fiza Zafar, where an audit showed that a third of a popular benchmark's test images were copies of
+            training images. My mathematics background in optimization, statistics and numerical analysis shapes how I
+            build and evaluate models.
           </p>
           <p>
-            Alongside research, I work as a freelance data analyst building dashboards and data pipelines in
-            Power&nbsp;BI, SQL and Excel.
+            Alongside research, I work as a freelance data analyst, building data pipelines and dashboards in
+            Python, SQL and Power&nbsp;BI.
           </p>
         </div>
         <div class="col-lg-5">
           <ul class="about-info">
             <li><strong>Name:</strong> Hafza Noor</li>
-            <li><strong>Email:</strong> <a href="mailto:noorhafza01@gmail.com">noorhafza01@gmail.com</a></li>
+            <li><strong>Email:</strong> <a href="mailto:hafzanoor3106@gmail.com">hafzanoor3106@gmail.com</a></li>
             <li><strong>From:</strong> Punjab, Pakistan</li>
-            <li><strong>Research interests:</strong> Environmental data science &amp; AI for sustainability, computer vision &amp; image analysis (incl. medical imaging), trustworthy AI, optimization</li>
+            <li><strong>ORCID:</strong> <a href="https://orcid.org/0009-0006-9174-0558" target="_blank" rel="noopener">0009-0006-9174-0558</a></li>
+            <li><strong>Research interests:</strong> Environmental big data and AI-driven sustainability assessment; air-pollution forecasting; carbon emissions and decoupling; trustworthy machine learning; optimization</li>
           </ul>
           <a href="images/Resume/resume.pdf" target="_blank" class="btn-custom mt-3">Download CV</a>
         </div>
@@ -392,86 +395,34 @@
     <section id="research" class="research-section">
     <div class="container">
       <div class="text-center mb-5">
-        <h2>Research &amp; AI Projects</h2>
-        <p class="section-subtitle">Recent work in environmental data science, computer vision and trustworthy AI</p>
+        <h2>Research Projects</h2>
+        <p class="section-subtitle">Environmental data science, machine learning and optimization</p>
       </div>
 
       <div class="row g-4">
 
-        <!-- Research 0: Environmental data science -->
-        <div class="col-lg-6">
-          <div class="research-card">
-            <span class="research-tag">Completed &middot; Environmental AI</span>
-            <h4>Forecasting PM2.5 Smog in Lahore with Machine Learning and Weather Data</h4>
-            <p>
-              Four years of hourly <strong>CAMS air-quality</strong> and <strong>ERA5 weather</strong> data (2022&ndash;2026) used to
-              explain Lahore's winter smog and forecast <strong>next-day PM2.5</strong> with Random Forest and Gradient Boosting.
-            </p>
-            <div class="research-stats">
-              <div><strong>R&sup2; 0.85</strong><small>next-day forecast, held-out 2025&ndash;26</small></div>
-              <div><strong>&minus;16.5%</strong><small>error vs. persistence baseline</small></div>
-              <div><strong>99.7%</strong><small>of days above WHO guideline</small></div>
-            </div>
-            <ul class="research-list">
-              <li><strong>Strict chronological split</strong>: trained on 2022&ndash;25, tested on the full 2025&ndash;26 smog season.</li>
-              <li>Smog days are cold, calm and humid with a <strong>shallow boundary layer</strong>; tomorrow's wind is the key predictor.</li>
-            </ul>
-            <div class="chips"><span>Python</span><span>Scikit-learn</span><span>Pandas</span><span>Time Series</span><span>Open-Meteo API</span></div>
-            <div class="research-links">
-              <a href="https://github.com/hafzanoor/lahore-pm25-forecasting" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code &amp; report</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Research 0b: Sustainability assessment -->
-        <div class="col-lg-6">
-          <div class="research-card">
-            <span class="research-tag">Completed &middot; Sustainability assessment</span>
-            <h4>What Drives CO&#8322; Emissions in Pakistan and China? Kaya&ndash;LMDI Decomposition and Decoupling, 1990&ndash;2022</h4>
-            <p>
-              Decomposed the growth in fossil CO&#8322; into <strong>population, affluence, energy-intensity and carbon-intensity</strong>
-              effects with the <strong>LMDI</strong> method, tested <strong>Tapio decoupling</strong> of GDP and emissions, and built
-              illustrative pathways for Pakistan to 2035.
-            </p>
-            <div class="research-stats">
-              <div><strong>+122%</strong><small>affluence share of China's CO&#8322; growth</small></div>
-              <div><strong>+70%</strong><small>population share in Pakistan</small></div>
-              <div><strong>&minus;30%</strong><small>energy per GDP in both, 1990&ndash;2022</small></div>
-            </div>
-            <ul class="research-list">
-              <li><strong>Exact decomposition:</strong> effects sum to the total change (residual &lt; 10<sup>&minus;8</sup> Mt).</li>
-              <li>China in <strong>weak decoupling</strong> since 2010; Pakistan's 2015&ndash;20 emissions grew 70% vs. 19% GDP as coal entered the power mix.</li>
-            </ul>
-            <div class="chips"><span>Python</span><span>LMDI</span><span>Kaya identity</span><span>Decoupling</span><span>Scenario analysis</span></div>
-            <div class="research-links">
-              <a href="https://github.com/hafzanoor/co2-decomposition-pakistan-china" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code &amp; report</a>
-            </div>
-          </div>
-        </div>
-
         <!-- Research 1 -->
         <div class="col-lg-6">
           <div class="research-card">
-            <span class="research-tag">Completed &middot; Live demo</span>
-            <h4>Explainable Brain Tumor MRI Classification with Uncertainty-Aware Decision Support</h4>
+            <span class="research-tag">Completed &middot; Preprint in preparation</span>
+            <h4>What Drives CO<sub>2</sub> Emissions in Pakistan and China? Kaya&ndash;LMDI Decomposition and Decoupling, 1990&ndash;2024</h4>
             <p>
-              Fine-tuned <strong>MobileNetV2</strong> classifies brain MRI into glioma, meningioma, pituitary tumor or no tumor,
-              with <strong>Grad-CAM</strong> explanations and <strong>human-review escalation</strong> for low-confidence scans.
+              Splits the growth of fossil CO<sub>2</sub> into <strong>population, income, energy intensity and carbon intensity</strong>
+              with the Kaya identity and an exact <strong>LMDI</strong> decomposition, and tests <strong>Tapio decoupling</strong> of emissions from GDP.
             </p>
             <div class="research-stats">
-              <div><strong>95.2%</strong><small>accuracy, 1,600 test images</small></div>
-              <div><strong>92.8%</strong><small>on duplicate-free subset</small></div>
-              <div><strong>36.4%</strong><small>test images leaked from training</small></div>
+              <div><strong>71%</strong><small>of Pakistan's growth from population</small></div>
+              <div><strong>72%</strong><small>of 2015&ndash;20 rise from the shift to coal</small></div>
+              <div><strong>167%</strong><small>of China's growth from income</small></div>
             </div>
             <ul class="research-list">
-              <li><strong>Leakage audit</strong> with perceptual hashing found 582 duplicated test images, so I report the clean score.</li>
-              <li><strong>Error analysis:</strong> glioma is the weakest class (recall 82%).</li>
-              <li><strong>Calibration:</strong> temperature scaling (T&nbsp;=&nbsp;1.83) cut negative log-likelihood by 15%.</li>
+              <li>Pakistan's energy was slightly more carbon-intensive in 2024 than in 1990, after new coal plants came online in 2017&ndash;2019.</li>
+              <li>The fall in emissions during the 2022 energy crisis did not last: emissions rose again in 2023.</li>
+              <li>Robustness check with two GDP datasets (World Bank and Maddison Project).</li>
             </ul>
-            <div class="chips"><span>PyTorch</span><span>Grad-CAM</span><span>FAISS</span><span>LangChain</span><span>Gradio</span></div>
+            <div class="chips"><span>Python</span><span>Pandas</span><span>LMDI</span><span>Kaya identity</span><span>Our World in Data</span></div>
             <div class="research-links">
-              <a href="https://github.com/hafzanoor/MRI_Agent_Gradio" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
-              <a href="https://hafzanoor-brain-tumor-classification-agent.hf.space/" target="_blank" rel="noopener"><i class="fas fa-play-circle"></i> Demo</a>
+              <a href="https://github.com/hafzanoor/co2-decomposition-pakistan-china" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code &amp; report</a>
             </div>
           </div>
         </div>
@@ -479,24 +430,24 @@
         <!-- Research 2 -->
         <div class="col-lg-6">
           <div class="research-card">
-            <span class="research-tag in-progress">Ongoing research</span>
-            <h4>3D Multimodal Brain Tumor Segmentation</h4>
+            <span class="research-tag">Completed</span>
+            <h4>Forecasting PM2.5 Smog in Lahore with Machine Learning and Weather Data</h4>
             <p>
-              A lightweight <strong>3D U-Net</strong> segments whole tumor, tumor core and enhancing tumor from four MRI
-              modalities, as groundwork for <strong>segmentation in real-world clinical MRI</strong>. Supervised by Dr.&nbsp;Fiza Zafar (BZU).
+              Four years of hourly <strong>CAMS air-quality</strong> and <strong>ERA5 weather</strong> data, used to describe Lahore's smog
+              seasons, find the weather conditions behind them, and forecast <strong>next-day PM2.5</strong>.
             </p>
             <div class="research-stats">
-              <div><strong>484</strong><small>MRI volumes (BraTS-derived)</small></div>
-              <div><strong>4</strong><small>modalities: FLAIR, T1w, T1gd, T2w</small></div>
-              <div><strong>338/73/73</strong><small>patient-level split, no leakage</small></div>
+              <div><strong>99.7%</strong><small>of days above the WHO guideline</small></div>
+              <div><strong>R&sup2; 0.85</strong><small>next-day forecast (MAE 10.9 &micro;g/m&sup3;)</small></div>
+              <div><strong>16.5%</strong><small>lower error than persistence</small></div>
             </div>
             <ul class="research-list">
-              <li>Per-modality z-score normalization on brain voxels; <strong>Dice loss</strong> on 128&sup3; patches.</li>
-              <li>Gradio prototype: upload a NIfTI scan, get region volumes and slice overlays.</li>
+              <li>Smog days are cold, calm and humid with a shallow boundary layer (&rho; = &minus;0.52).</li>
+              <li>Random forest and gradient boosting tested on a held-out smog season (chronological validation).</li>
             </ul>
-            <div class="chips"><span>PyTorch</span><span>3D U-Net</span><span>NiBabel</span><span>FAISS</span><span>Gradio</span></div>
+            <div class="chips"><span>Python</span><span>Scikit-learn</span><span>CAMS</span><span>ERA5</span><span>Open-Meteo API</span></div>
             <div class="research-links">
-              <a href="https://github.com/hafzanoor/Brain-Tumor-3D-Segmentation" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+              <a href="https://github.com/hafzanoor/lahore-pm25-forecasting" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code &amp; report</a>
             </div>
           </div>
         </div>
@@ -504,19 +455,25 @@
         <!-- Research 3 -->
         <div class="col-lg-6">
           <div class="research-card">
-            <span class="research-tag">AI agent app</span>
-            <h4>Brain MRI Decision-Support Agent (Streamlit)</h4>
+            <span class="research-tag">Completed &middot; Live demo</span>
+            <h4>Explainable Brain Tumor MRI Classification with Uncertainty-Aware Decision Support</h4>
             <p>
-              A <strong>multi-tool AI agent</strong> that analyzes a scan, explains it with Grad-CAM, and escalates uncertain
-              cases to a review queue, with a <strong>chat assistant</strong> that answers follow-up questions from a knowledge base.
+              Supervised by Dr.&nbsp;Fiza Zafar (BZU). A fine-tuned <strong>MobileNetV2</strong> classifies brain MRI into four classes,
+              with <strong>Grad-CAM</strong> explanations, <strong>calibration</strong> analysis and human review for low-confidence scans.
             </p>
             <div class="research-stats">
-              <div><strong>4</strong><small>agent tools: classify, explain, escalate, retrieve</small></div>
-              <div><strong>Adjustable</strong><small>confidence threshold for review</small></div>
+              <div><strong>95.2%</strong><small>accuracy, 1,600 test images</small></div>
+              <div><strong>36.4%</strong><small>test images leaked from training</small></div>
+              <div><strong>92.8%</strong><small>on duplicate-free subset</small></div>
             </div>
-            <div class="chips"><span>Streamlit</span><span>PyTorch</span><span>LangChain</span><span>Groq LLM</span></div>
+            <ul class="research-list">
+              <li><strong>Leakage audit</strong> with perceptual hashing found 582 duplicated test images, so I report the clean score.</li>
+              <li>Follow-up in progress: <a href="https://github.com/hafzanoor/Brain-Tumor-3D-Segmentation" target="_blank" rel="noopener">3D tumor segmentation</a> with a patient-level split.</li>
+            </ul>
+            <div class="chips"><span>PyTorch</span><span>Grad-CAM</span><span>Calibration</span><span>FAISS</span><span>Gradio</span></div>
             <div class="research-links">
-              <a href="https://github.com/hafzanoor/brain-tumor-mri-agent" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+              <a href="https://github.com/hafzanoor/MRI_Agent_Gradio" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+              <a href="https://hafzanoor-brain-tumor-classification-agent.hf.space/" target="_blank" rel="noopener"><i class="fas fa-play-circle"></i> Demo</a>
             </div>
           </div>
         </div>
@@ -524,17 +481,18 @@
         <!-- Research 4 -->
         <div class="col-lg-6">
           <div class="research-card">
-            <span class="research-tag">Completed &middot; Seminar talk</span>
+            <span class="research-tag">BS final-year project &middot; Seminar talk</span>
             <h4>Feature Selection for Tumor Classification using the Artificial Bee Colony Algorithm</h4>
             <p>
               Feature selection framed as an <strong>optimization problem</strong> that minimizes classification error, solved with
               the <strong>Artificial Bee Colony</strong> swarm-intelligence algorithm and compared with traditional methods.
+              Supervised by Dr.&nbsp;Fiza Zafar.
             </p>
             <div class="research-stats">
               <div><strong>4.00/4.00</strong><small>project grade</small></div>
-              <div><strong>3</strong><small>criteria: accuracy, convergence, cost</small></div>
+              <div><strong>~53%</strong><small>fewer features, similar accuracy</small></div>
             </div>
-            <div class="chips"><span>Python</span><span>NumPy</span><span>Pandas</span><span>Scikit-learn</span><span>Metaheuristics</span></div>
+            <div class="chips"><span>Python</span><span>NumPy</span><span>Scikit-learn</span><span>Metaheuristics</span></div>
             <div class="research-links">
               <a href="https://github.com/hafzanoor/Feature-Selection-using-ABC-Algorithm" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
             </div>
@@ -542,7 +500,7 @@
         </div>
 
       </div>
-      <p class="text-center research-disclaimer">Research prototypes for educational use only &ndash; not for clinical diagnosis.</p>
+      <p class="text-center research-disclaimer">The MRI tools are research prototypes for educational use only &ndash; not for clinical diagnosis.</p>
     </div>
   </section>
 
@@ -555,13 +513,6 @@
       </div>
       <div class="row justify-content-center">
         <div class="col-lg-9">
-          <div class="talk-item">
-            <div class="talk-year">2026</div>
-            <div>
-              <h5>Explainable Brain Tumor MRI Classification with Uncertainty-Aware Decision Support</h5>
-              <p>Graduate class presentation &middot; Bahauddin Zakariya University, Multan</p>
-            </div>
-          </div>
           <div class="talk-item">
             <div class="talk-year">2025</div>
             <div>
@@ -584,30 +535,30 @@
       <div class="row">
         <div class="col-md-6 col-lg-4 mb-4">
           <div class="service-box">
-            <i class="fas fa-x-ray service-icon"></i>
-            <h4>Medical Image Analysis</h4>
-            <p>2D classification and 3D segmentation of MRI with CNNs and U-Nets in PyTorch.</p>
+            <i class="fas fa-smog service-icon"></i>
+            <h4>Air-Quality &amp; Weather Data</h4>
+            <p>Working with CAMS air-quality and ERA5 reanalysis data; finding the weather conditions behind pollution episodes.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="service-box">
+            <i class="fas fa-industry service-icon"></i>
+            <h4>Emissions &amp; Decoupling Analysis</h4>
+            <p>Kaya identity, LMDI decomposition, Tapio decoupling and simple scenario analysis of CO<sub>2</sub> emissions.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="service-box">
+            <i class="fas fa-chart-line service-icon"></i>
+            <h4>Forecasting &amp; Machine Learning</h4>
+            <p>Time-series forecasting, random forests and gradient boosting, CNNs, with honest baselines and validation.</p>
           </div>
         </div>
         <div class="col-md-6 col-lg-4 mb-4">
           <div class="service-box">
             <i class="fas fa-eye service-icon"></i>
-            <h4>Explainable &amp; Trustworthy AI</h4>
-            <p>Grad-CAM explanations, calibration (ECE, temperature scaling) and leakage audits.</p>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 mb-4">
-          <div class="service-box">
-            <i class="fas fa-robot service-icon"></i>
-            <h4>AI Agents &amp; RAG Apps</h4>
-            <p>Retrieval with embeddings and FAISS, LLM reports, deployed with Gradio and Streamlit.</p>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 mb-4">
-          <div class="service-box">
-            <i class="fas fa-brain service-icon"></i>
-            <h4>Machine Learning Modeling</h4>
-            <p>Regression and classification models with proper validation, tuning and evaluation.</p>
+            <h4>Trustworthy Evaluation</h4>
+            <p>Leakage audits, calibration (ECE, temperature scaling), Grad-CAM explanations and robustness checks.</p>
           </div>
         </div>
         <div class="col-md-6 col-lg-4 mb-4">
@@ -639,12 +590,6 @@
         <div class="col-md-6">
           <h3 class="mb-4">My Education</h3>
           <div class="resume-box">
-            <span>2025 - Present</span>
-            <h4>Graduate Studies in Mathematics (CGPA 3.70 / 4)</h4>
-            <p class="text-muted">Bahauddin Zakariya University, Multan</p>
-            <p>4th in class. A grades in Deep Learning with Neural Networks, Optimization for Machine Learning, and Integral Inequalities. Research with Dr. Fiza Zafar on brain tumor MRI.</p>
-          </div>
-          <div class="resume-box">
             <span>2021 - 2025</span>
             <h4>BS Mathematics (CGPA 3.25 / 4)</h4>
             <p class="text-muted">Bahauddin Zakariya University, Multan</p>
@@ -665,9 +610,15 @@
           <h3 class="mb-4">My Experience</h3>
           <div class="resume-box">
             <span>2025 - Present</span>
-            <h4>Researcher &ndash; Medical Image Analysis</h4>
-            <p class="text-muted">Bahauddin Zakariya University, Multan</p>
-            <p>Building and evaluating deep learning models for brain tumor MRI (classification, 3D segmentation), including leakage audits, calibration analysis and explainability.</p>
+            <h4>Independent Research &ndash; Environmental Data Science</h4>
+            <p class="text-muted">Multan, Pakistan</p>
+            <p>Air-pollution forecasting for Lahore and decomposition of CO<sub>2</sub> emissions in Pakistan and China, with all code and reports released on GitHub.</p>
+          </div>
+          <div class="resume-box">
+            <span>2025 - 2026</span>
+            <h4>Research Projects &ndash; Brain MRI Classification</h4>
+            <p class="text-muted">Supervised by Dr. Fiza Zafar, CASPAM, BZU Multan</p>
+            <p>Built and evaluated a deep learning model for brain tumor MRI, including a train&ndash;test leakage audit, calibration analysis and explainability.</p>
           </div>
           <div class="resume-box">
             <span>Jan 2024 - Present</span>
@@ -703,7 +654,7 @@
     <div class="container">
 
       <div class="text-center mb-5">
-        <h2>Data Science &amp; Analytics Projects</h2>
+        <h2>Data Analytics Projects</h2>
         <p class="section-subtitle">Machine learning, data cleaning and business dashboards</p>
       </div>
 
@@ -784,7 +735,7 @@
     <div class="container">
       <div class="text-center mb-5">
         <h2>Contact Me</h2>
-        <p class="section-subtitle">Open to research collaborations, roles and projects</p>
+        <p class="section-subtitle">Open to research collaborations and graduate study opportunities</p>
       </div>
       <div class="row justify-content-center">
         <div class="col-lg-8">
@@ -828,7 +779,7 @@
         <li><a href="https://www.facebook.com/profile.php?id=61580635747809" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
         <li><a href="https://github.com/hafzanoor" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a></li>
         <li><a href="https://www.linkedin.com/in/hafza-noor-a40ab1236/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
-        <li><a href="mailto:noorhafza01@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a></li>
+        <li><a href="mailto:hafzanoor3106@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a></li>
       </ul>
     </div>
   </footer>
@@ -836,6 +787,6 @@
   <!-- JS -->
   <script src="js/bootstrap.bundle.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-  <script src="js/script.js?v=20261108"></script>
+  <script src="js/script.js?v=20261202"></script>
 </body>
 </html>

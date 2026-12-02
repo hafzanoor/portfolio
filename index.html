@@ -1,792 +1,387 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hafza Noor | Environmental Data Science &amp; Machine Learning</title>
-  <meta name="description" content="Hafza Noor – mathematics graduate (BZU, Pakistan) working on environmental data science: air-pollution forecasting, CO2 emissions decomposition and trustworthy machine learning.">
-
-  <!-- Favicon -->
-  <link rel="icon" href="images/favicon.png" type="image/png">
-  <link rel="shortcut icon" href="images/favicon.png" type="image/png">
-
-  <!-- Google Font -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-  <!-- Bootstrap CSS -->
-  <link rel="stylesheet" href="css/bootstrap.min.css">
-
-  <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-  <!-- Custom CSS -->
-  <link rel="stylesheet" href="./css/style.css?v=20261202">
-  <link rel="stylesheet" href="./css/responsive.css?v=20261202">
-
-  <!-- Styles for the 2026 sections (kept inline so the page works even if style.css is cached) -->
-  <style id="portfolio-2026">
-/* =========================
-   HERO TAGLINE (added Nov 2026)
-========================= */
-.hero-tagline {
-    font-size: 18px;
-    color: #ddd;
-    margin-top: 10px;
-}
-
-.about-info a {
-    color: #20c997;
-    text-decoration: none;
-}
-
-/* =========================
-   RESEARCH SECTION (added Nov 2026)
-========================= */
-.research-section {
-    padding: 80px 0;
-    background: #f8f9fa;
-}
-
-.research-section h2 {
-    font-size: 36px;
-    font-weight: 700;
-}
-
-.research-card {
-    background: #fff;
-    border-radius: 10px;
-    padding: 28px;
-    height: 100%;
-    border-top: 4px solid #20c997;
-    transition: 0.3s;
-}
-
-.research-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
-}
-
-.research-card h4 {
-    font-size: 19px;
-    font-weight: 600;
-    margin: 12px 0;
-}
-
-.research-card p,
-.research-list {
-    color: #555;
-    font-size: 15px;
-    line-height: 1.7;
-}
-
-.research-tag {
-    display: inline-block;
-    background: #20c997;
-    color: #fff;
-    font-size: 12px;
-    padding: 3px 10px;
-    border-radius: 4px;
-}
-
-.research-tag.in-progress {
-    background: #f0ad4e;
-}
-
-.research-stats {
-    display: flex;
-    gap: 12px;
-    margin: 15px 0;
-}
-
-.research-stats div {
-    flex: 1;
-    background: #f1fbf8;
-    border-radius: 6px;
-    padding: 10px;
-    text-align: center;
-}
-
-.research-stats strong {
-    display: block;
-    font-size: 22px;
-    color: #20c997;
-}
-
-.research-stats small {
-    color: #666;
-    font-size: 12px;
-}
-
-.research-note {
-    font-size: 13px !important;
-    font-style: italic;
-}
-
-.research-tools {
-    font-size: 13px !important;
-    color: #20c997 !important;
-    font-weight: 500;
-}
-
-.research-links a {
-    display: inline-block;
-    margin-right: 15px;
-    color: #111;
-    font-weight: 500;
-    text-decoration: none;
-    transition: 0.3s;
-}
-
-.research-links a:hover {
-    color: #20c997;
-}
-
-.research-disclaimer {
-    color: #888;
-    font-size: 13px;
-    margin-top: 30px;
-}
-
-.cert-list {
-    margin: 0;
-    padding-left: 18px;
-    font-size: 14px;
-    color: #555;
-}
-
-.cert-list li {
-    margin-bottom: 6px;
-}
-
-@media (max-width: 576px) {
-    .research-stats {
-        flex-wrap: wrap;
+  <title>Hafza Noor | Environmental Data Science</title>
+  <meta name="description" content="Hafza Noor, mathematics graduate from Bahauddin Zakariya University, Pakistan, working on environmental data science: air-pollution forecasting, CO2 emissions analysis and trustworthy machine learning.">
+  <meta property="og:title" content="Hafza Noor | Environmental Data Science">
+  <meta property="og:description" content="Air-pollution forecasting, CO2 emissions decomposition and trustworthy machine learning.">
+  <meta property="og:image" content="assets/hafza-noor.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d6b4f'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='30' fill='white' text-anchor='middle'%3EHN%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --green-950: #0b2e22;
+      --green-900: #0f3d2e;
+      --green-700: #1d6b4f;
+      --green-500: #2f8f6a;
+      --green-100: #e6f2ec;
+      --green-50:  #f3f8f5;
+      --ink: #1b2621;
+      --muted: #56645d;
+      --line: #dbe6e0;
+      --white: #ffffff;
+      --radius: 12px;
+      --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+      --sans: "Inter", -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     }
-    .research-stats div {
-        flex: 1 1 45%;
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+    body { margin: 0; font-family: var(--sans); color: var(--ink); background: var(--white); line-height: 1.65; font-size: 16.5px; }
+    a { color: var(--green-700); text-underline-offset: 3px; }
+    a:hover { color: var(--green-500); }
+    img { max-width: 100%; display: block; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+    /* NAV */
+    .nav { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.96); border-bottom: 1px solid var(--line); backdrop-filter: blur(6px); }
+    .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+    .brand { font-family: var(--serif); font-weight: 700; font-size: 20px; color: var(--green-900); text-decoration: none; }
+    .nav ul { list-style: none; display: flex; gap: 22px; margin: 0; padding: 0; }
+    .nav ul a { color: var(--ink); text-decoration: none; font-size: 15px; font-weight: 500; }
+    .nav ul a:hover, .nav ul a.active { color: var(--green-700); }
+    .menu-btn { display: none; background: none; border: 0; font-size: 24px; color: var(--green-900); cursor: pointer; }
+
+    /* HERO */
+    .hero { position: relative; overflow: hidden; color: var(--white);
+      background: linear-gradient(160deg, var(--green-950) 0%, var(--green-900) 55%, #134a37 100%); }
+    .hero .chart { position: absolute; left: 0; right: 0; bottom: 0; height: 46%; width: 100%; opacity: 0.85; pointer-events: none; }
+    .hero .chart { -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 35%); mask-image: linear-gradient(to bottom, transparent 0%, #000 35%); }
+    .hero .chart img { width: 100%; height: 100%; object-fit: fill; }
+    .hero .wrap { position: relative; z-index: 2; padding: 88px 24px 230px; }
+    .hero .kicker { text-transform: uppercase; letter-spacing: 0.14em; font-size: 13px; font-weight: 600; color: #a8e6c6; margin: 0 0 10px; }
+    .hero h1 { font-family: var(--serif); font-size: clamp(40px, 6vw, 64px); line-height: 1.08; margin: 0 0 14px; font-weight: 700; }
+    .hero .lead { font-size: clamp(17px, 2.2vw, 20px); max-width: 640px; color: #e2f2ea; margin: 0 0 28px; }
+    .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 999px; font-weight: 600; font-size: 15px; text-decoration: none; transition: 0.2s; }
+    .btn-solid { background: var(--white); color: var(--green-900); }
+    .btn-solid:hover { background: #d9f1e5; color: var(--green-900); }
+    .btn-ghost { border: 1.5px solid rgba(255,255,255,0.6); color: var(--white); }
+    .btn-ghost:hover { background: rgba(255,255,255,0.12); color: var(--white); }
+    .btn svg { width: 18px; height: 18px; fill: currentColor; }
+    .hero .caption { position: absolute; z-index: 2; right: 16px; bottom: 10px; margin: 0; font-size: 12px; color: rgba(255,255,255,0.8); text-align: right; background: rgba(11,46,34,0.75); padding: 4px 8px; border-radius: 6px; }
+
+    /* SECTIONS */
+    section { padding: 76px 0; }
+    section.alt { background: var(--green-50); }
+    h2 { font-family: var(--serif); font-size: 32px; color: var(--green-900); margin: 0 0 6px; }
+    .sub { color: var(--muted); margin: 0 0 36px; }
+
+    /* ABOUT */
+    .about { display: grid; grid-template-columns: 200px 1fr; gap: 44px; align-items: start; }
+    .about img { width: 200px; height: 200px; border-radius: 50%; object-fit: cover; object-position: center 25%; border: 5px solid var(--green-100); }
+    .about p { margin: 0 0 14px; }
+    .facts { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 15px; color: var(--muted); }
+    .facts strong { color: var(--ink); font-weight: 600; }
+
+    /* RESEARCH */
+    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
+    .card { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }
+    .card .fig { background: var(--white); border-bottom: 1px solid var(--line); padding: 12px; }
+    .card .fig img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; }
+    .card .body { padding: 22px 24px 24px; display: flex; flex-direction: column; flex: 1; }
+    .tag { align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.02em; color: var(--green-700); background: var(--green-100); padding: 3px 10px; border-radius: 999px; margin-bottom: 12px; }
+    .tag.ongoing { color: #8a5a00; background: #fdf1d8; }
+    .card h3 { font-family: var(--serif); font-size: 20px; line-height: 1.3; margin: 0 0 10px; color: var(--ink); }
+    .card p { margin: 0 0 14px; color: #33413a; font-size: 15.5px; }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 4px 0 16px; }
+    .stat { background: var(--green-50); border-radius: 8px; padding: 10px 8px; text-align: center; }
+    .stat b { display: block; font-size: 20px; color: var(--green-700); font-weight: 700; }
+    .stat span { font-size: 12px; color: var(--muted); line-height: 1.35; display: block; }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: auto 0 14px; padding-top: 4px; }
+    .chips span { font-size: 12px; color: var(--green-900); border: 1px solid var(--line); border-radius: 999px; padding: 2px 9px; }
+    .links { display: flex; gap: 18px; font-weight: 600; font-size: 15px; }
+    .links a { text-decoration: none; }
+    .links a::after { content: " \2192"; }
+    .note { font-size: 13px; color: var(--muted); margin-top: 24px; }
+
+    /* LISTS */
+    .pub { display: grid; grid-template-columns: 80px 1fr; gap: 18px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+    .pub:last-child { border-bottom: 0; }
+    .pub .yr { font-weight: 700; color: var(--green-700); }
+    .pub .title { font-weight: 600; }
+    .pub .meta { color: var(--muted); font-size: 15px; }
+    .skills { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px 40px; }
+    .skills h4 { margin: 0 0 4px; font-size: 15px; color: var(--green-900); }
+    .skills p { margin: 0; color: #33413a; font-size: 15px; }
+    .other { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px 40px; list-style: none; padding: 0; margin: 0; }
+    .other li { font-size: 15px; }
+    .other a { font-weight: 600; text-decoration: none; }
+    .other span { color: var(--muted); display: block; }
+
+    /* CV */
+    .cv-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 28px; }
+    .cv-col { flex: 1 1 300px; }
+    .cv-item { margin-bottom: 16px; }
+    .cv-item b { display: block; }
+    .cv-item span { color: var(--muted); font-size: 15px; }
+
+    /* CONTACT */
+    .contact { background: var(--green-900); color: var(--white); }
+    .contact h2 { color: var(--white); }
+    .contact .sub { color: #cfe9dc; }
+    .contact-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; max-width: 760px; }
+    .contact-item { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.15); border-radius: var(--radius); padding: 18px 20px; }
+    .contact-item small { display: block; text-transform: uppercase; letter-spacing: 0.1em; font-size: 11.5px; color: #a8e6c6; margin-bottom: 4px; }
+    .contact-item a, .contact-item div { color: var(--white); font-weight: 600; text-decoration: none; word-break: break-word; }
+    .contact-item a:hover { text-decoration: underline; }
+    footer { background: var(--green-950); color: #9cc4b1; font-size: 13.5px; text-align: center; padding: 18px 0; }
+
+    @media (max-width: 860px) {
+      .cards, .skills, .other { grid-template-columns: 1fr; }
+      .about { grid-template-columns: 1fr; gap: 22px; }
+      .about img { width: 160px; height: 160px; }
+      .menu-btn { display: block; }
+      .nav ul { display: none; position: absolute; top: 60px; left: 0; right: 0; background: var(--white); flex-direction: column; gap: 0; border-bottom: 1px solid var(--line); }
+      .nav ul.open { display: flex; }
+      .nav ul a { display: block; padding: 12px 24px; }
+      .hero .wrap { padding: 64px 24px 170px; }
+      .hero .chart { height: 30%; }
+      .contact-grid { grid-template-columns: 1fr; }
+      section { padding: 56px 0; }
+      .pub { grid-template-columns: 1fr; gap: 4px; }
     }
-}
-
-@media (max-width: 768px) {
-    #hero h1 {
-        font-size: 34px;
+    @media (max-width: 480px) {
+      .stats { grid-template-columns: 1fr 1fr; }
+      .hero .caption { display: none; }
     }
-}
-
-/* =========================
-   CHIPS, PROJECT CARDS, TALKS (added Nov 2026)
-========================= */
-.chips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-    margin: 12px 0;
-}
-
-.chips span {
-    background: #eef9f5;
-    color: #138a68;
-    border: 1px solid #c8eee1;
-    font-size: 12px;
-    font-weight: 500;
-    padding: 3px 10px;
-    border-radius: 20px;
-}
-
-.research-list {
-    padding-left: 18px;
-    margin-bottom: 0;
-}
-
-.research-list li {
-    margin-bottom: 4px;
-}
-
-.project-card {
-    background: #fff;
-    border-radius: 10px;
-    overflow: hidden;
-    height: 100%;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
-    transition: 0.3s;
-}
-
-.project-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
-}
-
-.project-card video {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    object-fit: cover;
-    display: block;
-    background: #111;
-}
-
-.project-body {
-    padding: 18px 20px 20px;
-}
-
-.project-body h4 {
-    font-size: 17px;
-    font-weight: 600;
-    margin-bottom: 8px;
-}
-
-.project-body p {
-    color: #555;
-    font-size: 14px;
-    line-height: 1.6;
-    margin-bottom: 0;
-}
-
-.talks-section {
-    padding: 80px 0;
-    background: #fff;
-}
-
-.talks-section h2 {
-    font-size: 36px;
-    font-weight: 700;
-}
-
-.talk-item {
-    display: flex;
-    gap: 20px;
-    align-items: flex-start;
-    padding: 18px 0;
-    border-bottom: 1px solid #eee;
-}
-
-.talk-item:last-child {
-    border-bottom: none;
-}
-
-.talk-year {
-    background: #20c997;
-    color: #fff;
-    font-weight: 600;
-    font-size: 14px;
-    padding: 6px 12px;
-    border-radius: 6px;
-    flex-shrink: 0;
-}
-
-.talk-item h5 {
-    font-size: 17px;
-    font-weight: 600;
-    margin-bottom: 4px;
-}
-
-.talk-item p {
-    color: #666;
-    font-size: 14px;
-    margin: 0;
-}
-
   </style>
 </head>
-
 <body>
 
-  <!-- NAVBAR -->
-  <header id="header" class="fixed-top">
-    <nav class="navbar navbar-expand-lg navbar-dark">
-      <div class="container">
-
-        <!-- Brand (left) -->
-        <div class="d-flex align-items-center me-auto">
-          <a class="navbar-brand" href="#">Hafza</a>
-        </div>
-
-        <!-- Toggler for mobile -->
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-
-        <!-- Navigation Links (center) + Social Icons (right) -->
-        <div class="collapse navbar-collapse" id="navbarNav">
-
-          <!-- Center: Navigation Links -->
-          <ul class="navbar-nav mx-auto">
-            <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
-            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-            <li class="nav-item"><a class="nav-link" href="#research">Research</a></li>
-            <li class="nav-item"><a class="nav-link" href="#talks">Talks</a></li>
-            <li class="nav-item"><a class="nav-link" href="#services">What I Do</a></li>
-            <li class="nav-item"><a class="nav-link" href="#resume">Resume</a></li>
-            <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
-            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-          </ul>
-
-          <!-- Right: Social Icons -->
-          <ul class="navbar-nav ms-auto d-flex align-items-center">
-            <li class="nav-item"><a class="nav-link" href="https://www.facebook.com/profile.php?id=61580635747809" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
-            <li class="nav-item"><a class="nav-link" href="https://github.com/hafzanoor" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a></li>
-            <li class="nav-item"><a class="nav-link" href="https://www.linkedin.com/in/hafza-noor-a40ab1236/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
-          </ul>
-
-        </div>
-      </div>
-    </nav>
-  </header>
-
-  <!-- HERO SECTION -->
-  <section id="hero">
-    <div class="overlay"></div>
-
-    <div class="container text-center text-white">
-      <p class="welcome-text">Welcome</p>
-      <h1>I'm <span id="typed">Hafza Noor</span></h1>
-      <p class="hero-tagline">Environmental Data Science &middot; Machine Learning &middot; Optimization</p>
-      <a href="#research" class="btn-custom mt-6">See My Research</a>
-    </div>
-
-    <div class="scroll-down">
-      <i class="fas fa-angle-down"></i>
-    </div>
-  </section>
-
-  <!-- ABOUT SECTION -->
-  <section id="about" class="about-section">
-    <div class="container">
-      <div class="text-center mb-5">
-        <h2>About Me</h2>
-        <p class="section-subtitle">Know Me More</p>
-      </div>
-      <div class="row">
-        <div class="col-lg-7">
-          <h3>Hello, I'm <span class="text-primary">Hafza Noor</span></h3>
-          <p>
-            I studied mathematics at Bahauddin Zakariya University, Multan (BS 2021&ndash;2025), and I now work on
-            <strong>environmental data science</strong>: using data, statistics and machine learning to understand air
-            pollution and carbon emissions. My recent projects forecast winter smog in Lahore from weather data and
-            decompose the drivers of CO<sub>2</sub> emissions in Pakistan and China from 1990 to 2024.
-          </p>
-          <p>
-            What I care about most is whether a result can be trusted: a fair baseline, a test set the model has never
-            seen, and an honest list of limitations. I learned this in my machine-learning work on brain MRI with
-            Dr.&nbsp;Fiza Zafar, where an audit showed that a third of a popular benchmark's test images were copies of
-            training images. My mathematics background in optimization, statistics and numerical analysis shapes how I
-            build and evaluate models.
-          </p>
-          <p>
-            Alongside research, I work as a freelance data analyst, building data pipelines and dashboards in
-            Python, SQL and Power&nbsp;BI.
-          </p>
-        </div>
-        <div class="col-lg-5">
-          <ul class="about-info">
-            <li><strong>Name:</strong> Hafza Noor</li>
-            <li><strong>Email:</strong> <a href="mailto:hafzanoor3106@gmail.com">hafzanoor3106@gmail.com</a></li>
-            <li><strong>From:</strong> Punjab, Pakistan</li>
-            <li><strong>ORCID:</strong> <a href="https://orcid.org/0009-0006-9174-0558" target="_blank" rel="noopener">0009-0006-9174-0558</a></li>
-            <li><strong>Research interests:</strong> Environmental big data and AI-driven sustainability assessment; air-pollution forecasting; carbon emissions and decoupling; trustworthy machine learning; optimization</li>
-          </ul>
-          <a href="images/Resume/resume.pdf" target="_blank" class="btn-custom mt-3">Download CV</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- RESEARCH SECTION -->
-    <section id="research" class="research-section">
-    <div class="container">
-      <div class="text-center mb-5">
-        <h2>Research Projects</h2>
-        <p class="section-subtitle">Environmental data science, machine learning and optimization</p>
-      </div>
-
-      <div class="row g-4">
-
-        <!-- Research 1 -->
-        <div class="col-lg-6">
-          <div class="research-card">
-            <span class="research-tag">Completed &middot; Preprint in preparation</span>
-            <h4>What Drives CO<sub>2</sub> Emissions in Pakistan and China? Kaya&ndash;LMDI Decomposition and Decoupling, 1990&ndash;2024</h4>
-            <p>
-              Splits the growth of fossil CO<sub>2</sub> into <strong>population, income, energy intensity and carbon intensity</strong>
-              with the Kaya identity and an exact <strong>LMDI</strong> decomposition, and tests <strong>Tapio decoupling</strong> of emissions from GDP.
-            </p>
-            <div class="research-stats">
-              <div><strong>71%</strong><small>of Pakistan's growth from population</small></div>
-              <div><strong>72%</strong><small>of 2015&ndash;20 rise from the shift to coal</small></div>
-              <div><strong>167%</strong><small>of China's growth from income</small></div>
-            </div>
-            <ul class="research-list">
-              <li>Pakistan's energy was slightly more carbon-intensive in 2024 than in 1990, after new coal plants came online in 2017&ndash;2019.</li>
-              <li>The fall in emissions during the 2022 energy crisis did not last: emissions rose again in 2023.</li>
-              <li>Robustness check with two GDP datasets (World Bank and Maddison Project).</li>
-            </ul>
-            <div class="chips"><span>Python</span><span>Pandas</span><span>LMDI</span><span>Kaya identity</span><span>Our World in Data</span></div>
-            <div class="research-links">
-              <a href="https://github.com/hafzanoor/co2-decomposition-pakistan-china" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code &amp; report</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Research 2 -->
-        <div class="col-lg-6">
-          <div class="research-card">
-            <span class="research-tag">Completed</span>
-            <h4>Forecasting PM2.5 Smog in Lahore with Machine Learning and Weather Data</h4>
-            <p>
-              Four years of hourly <strong>CAMS air-quality</strong> and <strong>ERA5 weather</strong> data, used to describe Lahore's smog
-              seasons, find the weather conditions behind them, and forecast <strong>next-day PM2.5</strong>.
-            </p>
-            <div class="research-stats">
-              <div><strong>99.7%</strong><small>of days above the WHO guideline</small></div>
-              <div><strong>R&sup2; 0.85</strong><small>next-day forecast (MAE 10.9 &micro;g/m&sup3;)</small></div>
-              <div><strong>16.5%</strong><small>lower error than persistence</small></div>
-            </div>
-            <ul class="research-list">
-              <li>Smog days are cold, calm and humid with a shallow boundary layer (&rho; = &minus;0.52).</li>
-              <li>Random forest and gradient boosting tested on a held-out smog season (chronological validation).</li>
-            </ul>
-            <div class="chips"><span>Python</span><span>Scikit-learn</span><span>CAMS</span><span>ERA5</span><span>Open-Meteo API</span></div>
-            <div class="research-links">
-              <a href="https://github.com/hafzanoor/lahore-pm25-forecasting" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code &amp; report</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Research 3 -->
-        <div class="col-lg-6">
-          <div class="research-card">
-            <span class="research-tag">Completed &middot; Live demo</span>
-            <h4>Explainable Brain Tumor MRI Classification with Uncertainty-Aware Decision Support</h4>
-            <p>
-              Supervised by Dr.&nbsp;Fiza Zafar (BZU). A fine-tuned <strong>MobileNetV2</strong> classifies brain MRI into four classes,
-              with <strong>Grad-CAM</strong> explanations, <strong>calibration</strong> analysis and human review for low-confidence scans.
-            </p>
-            <div class="research-stats">
-              <div><strong>95.2%</strong><small>accuracy, 1,600 test images</small></div>
-              <div><strong>36.4%</strong><small>test images leaked from training</small></div>
-              <div><strong>92.8%</strong><small>on duplicate-free subset</small></div>
-            </div>
-            <ul class="research-list">
-              <li><strong>Leakage audit</strong> with perceptual hashing found 582 duplicated test images, so I report the clean score.</li>
-              <li>Follow-up in progress: <a href="https://github.com/hafzanoor/Brain-Tumor-3D-Segmentation" target="_blank" rel="noopener">3D tumor segmentation</a> with a patient-level split.</li>
-            </ul>
-            <div class="chips"><span>PyTorch</span><span>Grad-CAM</span><span>Calibration</span><span>FAISS</span><span>Gradio</span></div>
-            <div class="research-links">
-              <a href="https://github.com/hafzanoor/MRI_Agent_Gradio" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
-              <a href="https://hafzanoor-brain-tumor-classification-agent.hf.space/" target="_blank" rel="noopener"><i class="fas fa-play-circle"></i> Demo</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Research 4 -->
-        <div class="col-lg-6">
-          <div class="research-card">
-            <span class="research-tag">BS final-year project &middot; Seminar talk</span>
-            <h4>Feature Selection for Tumor Classification using the Artificial Bee Colony Algorithm</h4>
-            <p>
-              Feature selection framed as an <strong>optimization problem</strong> that minimizes classification error, solved with
-              the <strong>Artificial Bee Colony</strong> swarm-intelligence algorithm and compared with traditional methods.
-              Supervised by Dr.&nbsp;Fiza Zafar.
-            </p>
-            <div class="research-stats">
-              <div><strong>4.00/4.00</strong><small>project grade</small></div>
-              <div><strong>~53%</strong><small>fewer features, similar accuracy</small></div>
-            </div>
-            <div class="chips"><span>Python</span><span>NumPy</span><span>Scikit-learn</span><span>Metaheuristics</span></div>
-            <div class="research-links">
-              <a href="https://github.com/hafzanoor/Feature-Selection-using-ABC-Algorithm" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
-            </div>
-          </div>
-        </div>
-
-      </div>
-      <p class="text-center research-disclaimer">The MRI tools are research prototypes for educational use only &ndash; not for clinical diagnosis.</p>
-    </div>
-  </section>
-
-  <!-- TALKS SECTION -->
-  <section id="talks" class="talks-section">
-    <div class="container">
-      <div class="text-center mb-5">
-        <h2>Talks &amp; Presentations</h2>
-        <p class="section-subtitle">Sharing research with the academic community</p>
-      </div>
-      <div class="row justify-content-center">
-        <div class="col-lg-9">
-          <div class="talk-item">
-            <div class="talk-year">2025</div>
-            <div>
-              <h5>Feature Selection for Tumor Classification using the Artificial Bee Colony Algorithm</h5>
-              <p>Departmental seminar &middot; CASPAM, Bahauddin Zakariya University, Multan</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SERVICES SECTION -->
-  <section id="services" class="services-section">
-    <div class="container">
-      <div class="text-center mb-5">
-        <h2>What I Do</h2>
-        <p class="section-subtitle">Skills I bring to research and projects</p>
-      </div>
-      <div class="row">
-        <div class="col-md-6 col-lg-4 mb-4">
-          <div class="service-box">
-            <i class="fas fa-smog service-icon"></i>
-            <h4>Air-Quality &amp; Weather Data</h4>
-            <p>Working with CAMS air-quality and ERA5 reanalysis data; finding the weather conditions behind pollution episodes.</p>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 mb-4">
-          <div class="service-box">
-            <i class="fas fa-industry service-icon"></i>
-            <h4>Emissions &amp; Decoupling Analysis</h4>
-            <p>Kaya identity, LMDI decomposition, Tapio decoupling and simple scenario analysis of CO<sub>2</sub> emissions.</p>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 mb-4">
-          <div class="service-box">
-            <i class="fas fa-chart-line service-icon"></i>
-            <h4>Forecasting &amp; Machine Learning</h4>
-            <p>Time-series forecasting, random forests and gradient boosting, CNNs, with honest baselines and validation.</p>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 mb-4">
-          <div class="service-box">
-            <i class="fas fa-eye service-icon"></i>
-            <h4>Trustworthy Evaluation</h4>
-            <p>Leakage audits, calibration (ECE, temperature scaling), Grad-CAM explanations and robustness checks.</p>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 mb-4">
-          <div class="service-box">
-            <i class="fas fa-project-diagram service-icon"></i>
-            <h4>Optimization &amp; Metaheuristics</h4>
-            <p>Linear and integer programming, genetic algorithms, PSO and Artificial Bee Colony.</p>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 mb-4">
-          <div class="service-box">
-            <i class="fas fa-chart-bar service-icon"></i>
-            <h4>Data Analysis &amp; Dashboards</h4>
-            <p>Data cleaning, EDA and interactive dashboards with Python, SQL, Excel and Power BI.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- RESUME SECTION -->
-  <section id="resume" class="resume-section">
-    <div class="container">
-      <div class="text-center mb-5">
-        <h2>Resume</h2>
-        <p class="section-subtitle">A summary of my Resume</p>
-      </div>
-      <div class="row">
-        <div class="col-md-6">
-          <h3 class="mb-4">My Education</h3>
-          <div class="resume-box">
-            <span>2021 - 2025</span>
-            <h4>BS Mathematics (CGPA 3.25 / 4)</h4>
-            <p class="text-muted">Bahauddin Zakariya University, Multan</p>
-            <p>Computational and applied mathematics. Coursework in linear algebra, probability &amp; statistics, numerical analysis, operations research and optimization. First Division; A grades in Optimization Theory, Design and Analysis of Algorithms, Time Series Analysis and the Final-Year Project.</p>
-          </div>
-          <h3 class="mb-4 mt-5">Certifications</h3>
-          <div class="resume-box">
-            <ul class="cert-list">
-              <li>Introduction to TensorFlow for AI, ML and Deep Learning &ndash; DeepLearning.AI</li>
-              <li>Data Science Professional Certificate &ndash; IBM</li>
-              <li>ETL and Data Pipelines with Shell, Airflow and Kafka &ndash; IBM</li>
-              <li>Introduction to Structured Query Language (SQL) &ndash; University of Michigan</li>
-              <li>Business Analytics for Decision Making &ndash; University of Colorado Boulder</li>
-            </ul>
-          </div>
-        </div>
-        <div class="col-md-6">
-          <h3 class="mb-4">My Experience</h3>
-          <div class="resume-box">
-            <span>2025 - Present</span>
-            <h4>Independent Research &ndash; Environmental Data Science</h4>
-            <p class="text-muted">Multan, Pakistan</p>
-            <p>Air-pollution forecasting for Lahore and decomposition of CO<sub>2</sub> emissions in Pakistan and China, with all code and reports released on GitHub.</p>
-          </div>
-          <div class="resume-box">
-            <span>2025 - 2026</span>
-            <h4>Research Projects &ndash; Brain MRI Classification</h4>
-            <p class="text-muted">Supervised by Dr. Fiza Zafar, CASPAM, BZU Multan</p>
-            <p>Built and evaluated a deep learning model for brain tumor MRI, including a train&ndash;test leakage audit, calibration analysis and explainability.</p>
-          </div>
-          <div class="resume-box">
-            <span>Jan 2024 - Present</span>
-            <h4>Freelance Data Analyst &amp; Consultant</h4>
-            <p class="text-muted">Remote</p>
-            <p>Data pipelines, SQL extraction and cleaning, and interactive Power BI dashboards with DAX KPIs for client reporting.</p>
-          </div>
-          <div class="resume-box">
-            <span>2022 - 2024</span>
-            <h4>Mathematics Instructor</h4>
-            <p class="text-muted">Gulshan Academy, Multan</p>
-            <p>Taught FSc mathematics (including Maple); designed and graded assessments and gave one-on-one support in problem solving.</p>
-          </div>
-          <div class="resume-box">
-            <span>2023 - 2024</span>
-            <h4>Girls Representative, BS Mathematics</h4>
-            <p class="text-muted">Bahauddin Zakariya University, Multan</p>
-            <p>Represented female students of the program and liaised with faculty on academic and administrative matters.</p>
-          </div>
-          <div class="resume-box">
-            <span>2022 - 2024</span>
-            <h4>Executive Member &ndash; CASPAM Youth Development Council</h4>
-            <p class="text-muted">Dept. of Computational &amp; Applied Mathematics, BZU</p>
-            <p>Organized academic events, workshops and seminars; liaison between students and faculty.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PORTFOLIO SECTION -->
-    <section id="portfolio" class="portfolio-section">
-    <div class="container">
-
-      <div class="text-center mb-5">
-        <h2>Data Analytics Projects</h2>
-        <p class="section-subtitle">Machine learning, data cleaning and business dashboards</p>
-      </div>
-
-      <div class="row g-4">
-
-        <div class="col-md-6 col-lg-4">
-          <div class="project-card">
-            <video src="videos/project4.mp4" muted autoplay loop playsinline preload="metadata" aria-label="House Price Prediction with Linear Regression demo"></video>
-            <div class="project-body">
-              <h4>House Price Prediction with Linear Regression</h4>
-              <p>Predicted house prices from income, house age, rooms and population on 5,000 records, with exploratory pair plots, a train/test split and model evaluation.</p>
-              <div class="chips"><span>Python</span><span>Pandas</span><span>Scikit-learn</span><span>Seaborn</span></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4">
-          <div class="project-card">
-            <video src="videos/project3.mp4" muted autoplay loop playsinline preload="metadata" aria-label="Bike-Sharing Demand Analysis demo"></video>
-            <div class="project-body">
-              <h4>Bike-Sharing Demand Analysis</h4>
-              <p>Explored how season, weather and humidity drive bike rentals: demand peaks in fall and on good-weather days, and is lowest in spring.</p>
-              <div class="chips"><span>Python</span><span>Pandas</span><span>Seaborn</span><span>Matplotlib</span></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4">
-          <div class="project-card">
-            <video src="videos/project1.mp4" muted autoplay loop playsinline preload="metadata" aria-label="Data Cleaning: NFL Play-by-Play Data demo"></video>
-            <div class="project-body">
-              <h4>Data Cleaning: NFL Play-by-Play Data</h4>
-              <p>Diagnosed missing data (about 28% of all cells empty), reasoned about why values were missing, and compared dropping versus filling strategies.</p>
-              <div class="chips"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Jupyter</span></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4">
-          <div class="project-card">
-            <video src="videos/project2.mp4" muted autoplay loop playsinline preload="metadata" aria-label="Mega Coffee Sales Analysis Dashboard demo"></video>
-            <div class="project-body">
-              <h4>Mega Coffee Sales Analysis Dashboard</h4>
-              <p>Interactive Power BI dashboard: yearly profit-target gauges, profit by country on a map, and profit by category, with product, category, location and year slicers.</p>
-              <div class="chips"><span>Power BI</span><span>DAX</span><span>Power Query</span></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4">
-          <div class="project-card">
-            <video src="videos/project5.mp4" muted autoplay loop playsinline preload="metadata" aria-label="Amazon Sales KPI Dashboard demo"></video>
-            <div class="project-body">
-              <h4>Amazon Sales KPI Dashboard: Actual vs Target</h4>
-              <p>Excel dashboard tracking sales, units sold and city coverage against targets, with breakdowns by product, state and city.</p>
-              <div class="chips"><span>Excel</span><span>Pivot Tables</span><span>KPIs</span></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4">
-          <div class="project-card">
-            <video src="videos/project6.mp4" muted autoplay loop playsinline preload="metadata" aria-label="Trading Journal & Performance Dashboard demo"></video>
-            <div class="project-body">
-              <h4>Trading Journal & Performance Dashboard</h4>
-              <p>Excel dashboard for a trading journal: equity growth, P&amp;L by time frame and by currency pair, win rate and target tracking, with interactive slicers.</p>
-              <div class="chips"><span>Excel</span><span>Slicers</span><span>Dashboard Design</span></div>
-              <div class="research-links"><a href="https://github.com/hafzanoor/Excel-Trade-Dashboard" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT SECTION -->
-  <section id="contact" class="contact-section">
-    <div class="container">
-      <div class="text-center mb-5">
-        <h2>Contact Me</h2>
-        <p class="section-subtitle">Open to research collaborations and graduate study opportunities</p>
-      </div>
-      <div class="row justify-content-center">
-        <div class="col-lg-8">
-          <form id="contact-form" action="https://formspree.io/f/maqpaknk" method="POST" onsubmit="return false;">
-
-            <div class="row mb-3">
-              <div class="col-md-6">
-                <input type="text" name="name" class="form-control" placeholder="Your Name" required>
-              </div>
-              <div class="col-md-6">
-                <input type="email" name="email" class="form-control" placeholder="Your Email" required>
-              </div>
-            </div>
-
-            <div class="mb-3">
-              <input type="text" name="subject" class="form-control" placeholder="Subject" required>
-            </div>
-
-            <div class="mb-3">
-              <textarea name="message" class="form-control" rows="5" placeholder="Message" required></textarea>
-            </div>
-
-            <div class="text-center">
-              <button type="submit" class="btn-custom" id="submit-btn">Send Message</button>
-            </div>
-
-            <!-- Message -->
-            <p id="form-status" style="display:none; color:#20c997; margin-top:10px;"></p>
-
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER SECTION -->
-  <footer id="footer" class="footer-section">
-    <div class="container text-center">
-      <p>&copy; 2026 Hafza Noor. All Rights Reserved.</p>
-      <ul class="social-icons list-unstyled d-flex justify-content-center mt-3">
-        <li><a href="https://www.facebook.com/profile.php?id=61580635747809" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
-        <li><a href="https://github.com/hafzanoor" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a></li>
-        <li><a href="https://www.linkedin.com/in/hafza-noor-a40ab1236/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
-        <li><a href="mailto:hafzanoor3106@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a></li>
+  <nav class="nav" aria-label="Main">
+    <div class="wrap">
+      <a class="brand" href="#top">Hafza Noor</a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <ul id="menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#preprints">Preprints</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#cv">CV</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
-  </footer>
+  </nav>
 
-  <!-- JS -->
-  <script src="js/bootstrap.bundle.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-  <script src="js/script.js?v=20261202"></script>
+  <header class="hero" id="top">
+    <div class="chart"><img src="assets/lahore-pm25.svg" alt=""></div>
+    <div class="wrap">
+      <p class="kicker">Environmental data science</p>
+      <h1>Hafza Noor</h1>
+      <p class="lead">I use data, statistics and machine learning to understand air pollution and carbon emissions in Pakistan and China. Mathematics graduate, Bahauddin Zakariya University, Multan, Pakistan.</p>
+      <div class="btns">
+        <a class="btn btn-solid" href="#research">See my research</a>
+        <a class="btn btn-ghost" href="cv/Hafza_Noor_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+        <a class="btn btn-ghost" href="https://github.com/hafzanoor" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6a4.7 4.7 0 0 1 1.3-3.2 4.3 4.3 0 0 1 .1-3.2s1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5a4.3 4.3 0 0 1 .1 3.2 4.7 4.7 0 0 1 1.3 3.2c0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>GitHub</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/hafza-noor-a40ab1236/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>LinkedIn</a>
+        <a class="btn btn-ghost" href="https://orcid.org/0009-0006-9174-0558" target="_blank" rel="noopener" aria-label="ORCID"><svg viewBox="0 0 24 24"><path d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24zM7.4 17.4H5.9V7h1.5v10.4zM6.6 5.8a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm11.5 6.3c0 3-1.9 5.3-5.3 5.3H9.2V7h3.6c3.4 0 5.3 2.3 5.3 5.1zm-1.6 0c0-2.4-1.5-3.8-3.8-3.8h-2v7.6h2c2.3 0 3.8-1.4 3.8-3.8z"/></svg>ORCID</a>
+      </div>
+    </div>
+    <p class="caption">Background: daily PM2.5 in Lahore, Aug 2022 – Oct 2026 (7-day average);<br>dashed line = WHO 24-hour guideline. From my own analysis.</p>
+  </header>
+
+  <section id="about">
+    <div class="wrap about">
+      <img src="assets/hafza-noor.jpg" alt="Photo of Hafza Noor" width="200" height="200">
+      <div>
+        <h2>About</h2>
+        <p>
+          I studied mathematics at Bahauddin Zakariya University, Multan (BS 2021&ndash;2025), and I now work on
+          environmental data science. My recent projects forecast winter smog in Lahore from weather data, and
+          decompose the drivers of CO<sub>2</sub> emissions in Pakistan and China from 1990 to 2024.
+        </p>
+        <p>
+          What I care about most is whether a result can be trusted: a fair baseline, a test set the model has never
+          seen, and an honest list of limitations. I learned this in my machine-learning work on brain MRI with
+          Dr.&nbsp;Fiza Zafar, where an audit showed that a third of a popular benchmark's test images were copies of
+          training images. My background in optimization, statistics and numerical analysis shapes how I build and
+          evaluate models.
+        </p>
+        <p>
+          My interests are environmental big data and AI-driven sustainability assessment: air quality, urban
+          ecosystems and climate.
+        </p>
+        <div class="facts">
+          <span><strong>Based in</strong> Multan, Pakistan</span>
+          <span><strong>Languages</strong> Urdu, English, Chinese (beginner)</span>
+          <span><strong>Also</strong> freelance data analyst since 2024</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="research" class="alt">
+    <div class="wrap">
+      <h2>Research</h2>
+      <p class="sub">Each project has open code, data and a written report on GitHub.</p>
+      <div class="cards">
+
+        <article class="card">
+          <div class="fig"><img src="assets/co2-drivers.png" alt="Bar chart: share of the 1990–2024 rise in fossil CO2 from population, income, energy intensity and carbon intensity, for Pakistan and China" loading="lazy" width="1280" height="720"></div>
+          <div class="body">
+            <span class="tag">Preprint in preparation</span>
+            <h3>What drives CO<sub>2</sub> emissions in Pakistan and China? 1990&ndash;2024</h3>
+            <p>Kaya identity and exact LMDI decomposition of fossil CO<sub>2</sub> into population, income, energy intensity and carbon intensity, with Tapio decoupling and scenarios for Pakistan to 2035.</p>
+            <div class="stats">
+              <div class="stat"><b>71%</b><span>of Pakistan's growth from population</span></div>
+              <div class="stat"><b>72%</b><span>of the 2015&ndash;20 rise from the shift to coal</span></div>
+              <div class="stat"><b>167%</b><span>of China's growth from rising income</span></div>
+            </div>
+            <div class="chips"><span>Python</span><span>LMDI</span><span>Kaya identity</span><span>Decoupling</span></div>
+            <div class="links"><a href="https://github.com/hafzanoor/co2-decomposition-pakistan-china" target="_blank" rel="noopener">Code &amp; report</a></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="fig"><img src="assets/pm25-by-month.png" alt="Bar chart of average PM2.5 in Lahore by month, far above the WHO guideline in every month and highest in November to January" loading="lazy" width="1280" height="720"></div>
+          <div class="body">
+            <span class="tag">Completed</span>
+            <h3>Forecasting PM2.5 smog in Lahore with machine learning and weather data</h3>
+            <p>Four years of hourly CAMS air-quality and ERA5 weather data: how severe Lahore's smog is, which weather traps it, and how well tomorrow's PM2.5 can be predicted.</p>
+            <div class="stats">
+              <div class="stat"><b>99.7%</b><span>of days above the WHO guideline</span></div>
+              <div class="stat"><b>R&sup2; 0.85</b><span>next-day forecast, MAE 10.9 &micro;g/m&sup3;</span></div>
+              <div class="stat"><b>16.5%</b><span>lower error than persistence</span></div>
+            </div>
+            <div class="chips"><span>Scikit-learn</span><span>CAMS</span><span>ERA5</span><span>Time series</span></div>
+            <div class="links"><a href="https://github.com/hafzanoor/lahore-pm25-forecasting" target="_blank" rel="noopener">Code &amp; report</a></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="fig"><img src="assets/mri-confusion.png" alt="Confusion matrix of test-set predictions for four brain MRI classes; most errors are gliomas predicted as meningioma or no tumor" loading="lazy" width="1280" height="720"></div>
+          <div class="body">
+            <span class="tag">Completed &middot; Live demo</span>
+            <h3>Explainable brain tumor MRI classification with uncertainty-aware decision support</h3>
+            <p>Supervised by Dr.&nbsp;Fiza Zafar (BZU). A fine-tuned MobileNetV2 with Grad-CAM explanations, calibration analysis and human review for low-confidence scans, plus an audit of the benchmark for train&ndash;test leakage.</p>
+            <div class="stats">
+              <div class="stat"><b>95.2%</b><span>accuracy, 1,600 test images</span></div>
+              <div class="stat"><b>36.4%</b><span>of test images leaked from training</span></div>
+              <div class="stat"><b>92.8%</b><span>on the duplicate-free subset</span></div>
+            </div>
+            <div class="chips"><span>PyTorch</span><span>Grad-CAM</span><span>Calibration</span><span>Gradio</span></div>
+            <div class="links">
+              <a href="https://github.com/hafzanoor/MRI_Agent_Gradio" target="_blank" rel="noopener">Code</a>
+              <a href="https://hafzanoor-brain-tumor-classification-agent.hf.space/" target="_blank" rel="noopener">Live demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="fig"><img src="assets/abc-schematic.png" alt="Diagram of the Artificial Bee Colony search: employed, onlooker and scout bees improve feature subsets until the best subset is found" loading="lazy" width="1280" height="720"></div>
+          <div class="body">
+            <span class="tag">BS final-year project &middot; 4.00/4.00</span>
+            <h3>Feature selection with the Artificial Bee Colony algorithm</h3>
+            <p>Supervised by Dr.&nbsp;Fiza Zafar. Feature selection framed as an optimization problem and solved with a swarm-intelligence metaheuristic, compared with traditional selection methods.</p>
+            <div class="stats">
+              <div class="stat"><b>~53%</b><span>fewer features</span></div>
+              <div class="stat"><b>94.9%</b><span>accuracy vs 95.6% with all features</span></div>
+              <div class="stat"><b>2025</b><span>departmental seminar</span></div>
+            </div>
+            <div class="chips"><span>Optimization</span><span>Metaheuristics</span><span>Python</span></div>
+            <div class="links"><a href="https://github.com/hafzanoor/Feature-Selection-using-ABC-Algorithm" target="_blank" rel="noopener">Code</a></div>
+          </div>
+        </article>
+
+      </div>
+      <p class="note">Also in progress: <a href="https://github.com/hafzanoor/Brain-Tumor-3D-Segmentation" target="_blank" rel="noopener">3D brain tumor segmentation</a> with a patient-level split. The MRI tools are research prototypes for education only, not for clinical use.</p>
+    </div>
+  </section>
+
+  <section id="preprints">
+    <div class="wrap">
+      <h2>Preprints &amp; talks</h2>
+      <p class="sub">Written work and presentations.</p>
+      <div class="pub">
+        <div class="yr">2026</div>
+        <div>
+          <div class="title">What drives CO<sub>2</sub> emissions in Pakistan and China? A Kaya&ndash;LMDI decomposition and decoupling analysis, 1990&ndash;2024</div>
+          <div class="meta">H. Noor &middot; Preprint in preparation &middot; <a href="https://github.com/hafzanoor/co2-decomposition-pakistan-china" target="_blank" rel="noopener">code and data</a></div>
+        </div>
+      </div>
+      <div class="pub">
+        <div class="yr">2025</div>
+        <div>
+          <div class="title">Feature selection for tumor classification using the Artificial Bee Colony algorithm</div>
+          <div class="meta">Departmental seminar &middot; CASPAM, Bahauddin Zakariya University, Multan</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="alt">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <p class="sub">What I use in my work.</p>
+      <div class="skills">
+        <div><h4>Environmental data</h4><p>CAMS air quality and ERA5 reanalysis (Open-Meteo API), Our World in Data and Global Carbon Budget, emission decomposition (Kaya, LMDI), decoupling analysis (Tapio), scenarios</p></div>
+        <div><h4>Machine learning</h4><p>Random forests and gradient boosting, time-series forecasting with honest baselines, CNNs and transfer learning, calibration, Grad-CAM, leakage audits</p></div>
+        <div><h4>Mathematics &amp; optimization</h4><p>Linear algebra, matrix computation, numerical analysis, statistics, linear and integer programming, metaheuristics (ABC, PSO, GA)</p></div>
+        <div><h4>Programming &amp; tools</h4><p>Python (pandas, NumPy, scikit-learn, PyTorch, Matplotlib), SQL, Git and GitHub, Gradio, Streamlit, Power BI, Excel</p></div>
+      </div>
+      <h3 style="font-family:var(--serif); color:var(--green-900); margin:44px 0 14px; font-size:22px;">Other data work</h3>
+      <ul class="other">
+        <li><a href="https://github.com/hafzanoor/Using-Multiple-Linear-Regression-model-for-predicting-economic-growth-indicators" target="_blank" rel="noopener">GDP prediction with multiple linear regression</a><span>Why an R&sup2; near 1 can come from an accounting identity, not predictive power.</span></li>
+        <li><a href="https://github.com/hafzanoor/salary-prediction-gradient-descent" target="_blank" rel="noopener">Gradient descent from scratch</a><span>Linear regression with hand-derived gradients and convergence analysis.</span></li>
+        <li><a href="https://github.com/hafzanoor/Sales-Dashboard-Excel" target="_blank" rel="noopener">Retail sales dashboard (Excel)</a><span>KPIs, pivot charts and slicers for a retail chain.</span></li>
+        <li><a href="https://github.com/hafzanoor/Excel-Trade-Dashboard" target="_blank" rel="noopener">Trading performance dashboard (Excel)</a><span>Equity curve, monthly P&amp;L and win-rate tracking.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="cv">
+    <div class="wrap">
+      <h2>CV</h2>
+      <p class="sub">A short version. <a href="cv/Hafza_Noor_CV.pdf" target="_blank" rel="noopener">Download the full CV (PDF)</a>.</p>
+      <div class="cv-row">
+        <div class="cv-col">
+          <h4 style="margin:0 0 12px; color:var(--green-900);">Education</h4>
+          <div class="cv-item"><b>BS Mathematics, 2021&ndash;2025</b><span>Bahauddin Zakariya University, Multan &middot; First Division &middot; A grades in Optimization Theory, Design and Analysis of Algorithms, Time Series Analysis and the final-year project</span></div>
+          <h4 style="margin:24px 0 12px; color:var(--green-900);">Certificates</h4>
+          <div class="cv-item"><span>IBM Data Science Professional Certificate &middot; TensorFlow for AI, ML and Deep Learning (DeepLearning.AI) &middot; ETL and Data Pipelines (IBM) &middot; SQL (University of Michigan)</span></div>
+        </div>
+        <div class="cv-col">
+          <h4 style="margin:0 0 12px; color:var(--green-900);">Experience</h4>
+          <div class="cv-item"><b>Independent research, environmental data science</b><span>2025&ndash;present &middot; Lahore PM2.5 forecasting; CO<sub>2</sub> drivers in Pakistan and China</span></div>
+          <div class="cv-item"><b>Research projects, supervised by Dr. Fiza Zafar</b><span>2025&ndash;2026 &middot; CASPAM, BZU &middot; brain MRI classification; ABC feature selection</span></div>
+          <div class="cv-item"><b>Freelance data analyst</b><span>2024&ndash;present &middot; data pipelines and Power BI dashboards</span></div>
+          <div class="cv-item"><b>Mathematics instructor</b><span>2022&ndash;2024 &middot; Gulshan Academy, Multan</span></div>
+          <div class="cv-item"><b>Girls Representative, BS Mathematics &middot; Executive Member, CASPAM Youth Development Council</b><span>2022&ndash;2024 &middot; BZU</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p class="sub">I'm happy to hear about research and graduate study opportunities.</p>
+      <div class="contact-grid">
+        <div class="contact-item"><small>Email</small><a href="mailto:hafzanoor3106@gmail.com">hafzanoor3106@gmail.com</a></div>
+        <div class="contact-item"><small>GitHub</small><a href="https://github.com/hafzanoor" target="_blank" rel="noopener">github.com/hafzanoor</a></div>
+        <div class="contact-item"><small>LinkedIn</small><a href="https://www.linkedin.com/in/hafza-noor-a40ab1236/" target="_blank" rel="noopener">hafza-noor-a40ab1236</a></div>
+        <div class="contact-item"><small>ORCID</small><a href="https://orcid.org/0009-0006-9174-0558" target="_blank" rel="noopener">0009-0006-9174-0558</a></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>&copy; 2026 Hafza Noor &middot; Last updated December 2026</footer>
+
+  <script>
+    // mobile menu
+    const btn = document.querySelector('.menu-btn'), menu = document.getElementById('menu');
+    btn.addEventListener('click', () => { const o = menu.classList.toggle('open'); btn.setAttribute('aria-expanded', o); });
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { menu.classList.remove('open'); btn.setAttribute('aria-expanded', false); }));
+    // highlight the section in view
+    const links = [...menu.querySelectorAll('a')];
+    const obs = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
+    }), { rootMargin: '-45% 0px -50% 0px' });
+    document.querySelectorAll('section[id]').forEach(s => obs.observe(s));
+  </script>
 </body>
 </html>

@@ -4,7 +4,7 @@
 document.addEventListener("DOMContentLoaded", function () {
 
     var typed = new Typed('#typed', {
-        strings: ["Hafza Noor", "a Computer Vision Researcher", "a Data Scientist", "a Mathematician"],
+        strings: ["Hafza Noor", "an Environmental Data Scientist", "a Mathematician", "a Machine Learning Practitioner"],
         typeSpeed: 80,
         backSpeed: 50,
         backDelay: 1500,

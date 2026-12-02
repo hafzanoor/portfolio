@@ -1,2 +1,4 @@
 # portfolio
-Personal portfolio focused on machine learning, data analysis, and building reliable data-driven solutions.
+Personal website of Hafza Noor: environmental data science, machine learning and optimization.
+
+Live at https://hafzanoor.github.io/portfolio/
